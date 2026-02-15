@@ -10,7 +10,16 @@ public class UserMapper implements IModelMapper<User> {
     public User fromResultSet(ResultSet rs) throws SQLException {
         User user = new User();
 
-        user.setId(rs.getInt("id"));
+        user.setId(rs.getLong("id"));
+        user.getFirstname(rs.getString("Firstname"));
+        user.setLastname(rs.getString("lastname"));
+        user.setMiddlename(rs.getString("middname"));
+        user.setEmail(rs.getString("imail"));
+        user.setPhone(rs.getString("phone"));
+        user.setBitrthDate(rs.getString(bitrth));
+        user.setMiddlaname(rs.getString(middlaname));
+
+
 
         return user;
     }
