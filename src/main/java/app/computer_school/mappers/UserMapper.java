@@ -1,6 +1,7 @@
-package app.computer_school.system.database;
+package app.computer_school.mappers;
 
 import app.computer_school.models.User;
+import app.computer_school.system.database.IModelMapper;
 
 import java.sql.ResultSet;
 import java.sql.SQLException;

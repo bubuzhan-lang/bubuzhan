@@ -1,7 +1,11 @@
 package app.computer_school.models;
 
+import app.computer_school.system.database.QueryBuilder;
+
 public class User {
-    protected int id;
+    public static QueryBuilder<User> querty;
+    public static QueryBuilder<User> query;
+    protected Long id;
     protected String firstname;
     protected String lastname;
     protected String middlename;
@@ -12,7 +16,7 @@ public class User {
     public User() {}
 
     public User(
-            int id,
+            Long id,
             String firstname,
             String lastname,
             String middlename,
@@ -29,11 +33,11 @@ public class User {
         this.email = email;
     }
 
-    public int getId() {
-        return id;
+    public Long getId() {
+        return this.id;
     }
 
-    public void setId(int id) {
+    public void setId(Long id) {
         this.id = id;
     }
 
