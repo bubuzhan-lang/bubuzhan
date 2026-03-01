@@ -27,7 +27,7 @@ target/
 /nbproject/private/
 /nbbuild/
 /dist/
-/nbdist/
+/nbdist/r
 /.nb-gradle/
 build/
 !**/src/main/**/build/

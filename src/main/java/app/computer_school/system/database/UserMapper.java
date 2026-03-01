@@ -16,6 +16,11 @@ public class UserMapper implements IModelMapper<User> {
         user.setMiddlename(rs.getString("middname"));
         user.setEmail(rs.getString("imail"));
         user.setPhone(rs.getString("phone"));
+
+
+
+
+
         user.setBitrthDate(rs.getString(bitrth));
         user.setMiddlaname(rs.getString(middlaname));
 
